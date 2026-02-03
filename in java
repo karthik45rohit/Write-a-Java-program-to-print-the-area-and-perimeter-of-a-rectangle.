@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+public class Rectangle {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        double width = sc.nextDouble();
+        double height = sc.nextDouble();
+
+        double perimeter = 2 * (width + height);
+        double area = width * height;
+
+        System.out.printf(
+            "Perimeter is 2*(%.1f + %.1f) = %.2f\n",
+            height, width, perimeter
+        );
+
+        System.out.printf(
+            "Area is %.1f * %.1f = %.2f",
+            width, height, area
+        );
+
+        sc.close();
+    }
+}
